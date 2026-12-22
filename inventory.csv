@@ -1,0 +1,35 @@
+url,title,type,topic
+/posluhy/fop-bukhhalter/,Бухгалтерський супровід ФОП,service,fop-bukhhalter
+/posluhy/zvitnist/,Підготовка звітності,service,zvitnist
+/posluhy/reyestratsiya-fop/,Супровід реєстрації ФОП,service,reyestratsiya-fop
+/posluhy/zarplata/,Облік зарплати,service,zarplata
+/blog/article-01/,Документи підприємця,article,fop-bukhhalter
+/blog/article-02/,Щомісячна папка,article,fop-bukhhalter
+/blog/article-03/,Робота з квитанціями,article,fop-bukhhalter
+/blog/article-04/,Підготовка до консультації,article,fop-bukhhalter
+/blog/article-05/,Платежі та документи,article,fop-bukhhalter
+/blog/article-06/,Що передати бухгалтеру,article,fop-bukhhalter
+/blog/article-07/,Доступ до папок,article,fop-bukhhalter
+/blog/article-08/,Щоденник операцій,article,fop-bukhhalter
+/blog/article-09/,Зібрати звітні матеріали,article,zvitnist
+/blog/article-10/,Перевірка даних,article,zvitnist
+/blog/article-11/,Календар нагадувань,article,zvitnist
+/blog/article-12/,Помилки у файлах,article,zvitnist
+/blog/article-13/,Архів звітів,article,zvitnist
+/blog/article-14/,Підготовка підсумку,article,zvitnist
+/blog/article-15/,Невідомі показники,article,zvitnist
+/blog/article-16/,Комунікація зі спеціалістом,article,zvitnist
+/blog/article-17/,Перші питання бізнесу,article,reyestratsiya-fop
+/blog/article-18/,Підготовка документів,article,reyestratsiya-fop
+/blog/article-19/,План старту,article,reyestratsiya-fop
+/blog/article-20/,Що уточнити до старту,article,reyestratsiya-fop
+/blog/article-21/,Ролі й завдання,article,reyestratsiya-fop
+/blog/article-22/,Папка нового бізнесу,article,reyestratsiya-fop
+/blog/article-23/,Зустріч із консультантом,article,reyestratsiya-fop
+/blog/article-24/,Таблиця команди,article,zarplata
+/blog/article-25/,Робочі записи,article,zarplata
+/blog/article-26/,Питання про оплату,article,zarplata
+/blog/article-27/,Командний календар,article,zarplata
+/blog/article-28/,Зміни у команді,article,zarplata
+/blog/article-29/,Перевірка таблиць,article,zarplata
+/blog/article-30/,Щомісячний підсумок,article,zarplata
